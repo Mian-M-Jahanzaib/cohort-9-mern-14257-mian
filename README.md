@@ -4,7 +4,7 @@ A full-stack notes app with private accounts, a rich text editor, and a REST API
 
 I built it on my own during the **10Pearls 10PShine internship program (Cohort 9)**, July to September 2026. The work went through 7 pull requests, each reviewed by CodeRabbit and merged by my mentor.
 
-![Dashboard with four notes, search and sorting](screenshots/dashboard.png)
+![Dashboard with four notes, search and sorting](dashboard.png)
 
 ## Features
 
@@ -28,7 +28,7 @@ I built it on my own during the **10Pearls 10PShine internship program (Cohort 9
 
 | Home | Editor |
 | --- | --- |
-| ![Home page](screenshots/home.png) | ![Note editor](screenshots/editor.png) |
+| ![Home page](home.png) | ![Note editor](editor.png) |
 
 ## Security
 
